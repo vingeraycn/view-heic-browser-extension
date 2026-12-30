@@ -5,7 +5,8 @@ import { fileURLToPath } from "node:url"
 export default defineConfig({
   manifest: () => ({
     name: "View HEIC",
-    description: "View HEIC as Normal Image in Your Browser",
+    description: "__MSG_extensionDescription__",
+    default_locale: "en",
     permissions: ["storage", "activeTab"],
     host_permissions: getAnalyticsHostPermissions(),
   }),

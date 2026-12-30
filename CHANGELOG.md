@@ -5,6 +5,20 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
+## [1.4.3] - 2026-12-30
+
+### Added
+
+- Localized extension metadata and store descriptions for Arabic, German, Spanish, Japanese, and Korean, with English fallback.
+
+### Security
+
+- Updated compatible build and Firefox tooling dependencies since 1.4.2.
+
+### Changed
+
+- Preserved existing extension permissions and conversion behavior.
+
 ## [1.4.2] - 2026-10-06
 
 ### Security

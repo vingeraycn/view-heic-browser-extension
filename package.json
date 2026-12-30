@@ -2,7 +2,7 @@
   "name": "view-heic",
   "description": "View HEIC Image as Normal Image in Your Browser",
   "private": true,
-  "version": "1.4.2",
+  "version": "1.4.3",
   "type": "module",
   "scripts": {
     "dev": "wxt",
