@@ -113,6 +113,6 @@ Image conversion runs locally. Usage analytics may be disabled in the extension;
 
 | Version | Changes | Status |
 | --- | --- | --- |
-| 1.4.2 (development candidate) | Localized listing metadata and draft detailed descriptions | Not submitted; version unchanged |
+| 1.4.3 | Localized listing metadata and detailed descriptions | Prepared for store submission |
 
 The corresponding locale folders must be present in the uploaded extension package before editing localized store listings. Verify each description against the actual package and review the existing store metadata and disclosures before submission.
